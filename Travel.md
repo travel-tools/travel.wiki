@@ -1,4 +1,4 @@
-# Travel
+# Basics of Travel
 
 Travel lets you split your Python code into several reusable components.
 
@@ -43,7 +43,7 @@ For instance, let's say you have this structure:
   bag.yml
 ```
 
-So you have a common package, `index`, and two other packages, `searcher` and `indexer` exposing specific functionalities of a index-based module though HTTP APIs.
+In this case you have a common package, `index`, and two other packages, `searcher` and `indexer` exposing specific functionalities of a index-based module through HTTP APIs.
 
 As you can see, a Bag can just be a containing folder for other Bags (`apis` is containing `searcher` and `indexer`). These Bags, like the one of your main project, are simply empty.
 
