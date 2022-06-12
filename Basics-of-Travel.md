@@ -1,10 +1,6 @@
-# Basics of Travel
+# Key concepts
 
-Travel lets you split your Python code into several reusable components.
-
-## Key concepts
-
-### Bag
+## Bag
 
 A single Python package is wrapped in a Bag, which is a folder with a `bag.yml` file.
 
@@ -22,7 +18,7 @@ requirements:
 
 This means that the Virtual Environment of this Bag will have these two packages installed (and their requirements as well), along with your package in development mode.
 
-### Dependencies between Bags
+## Dependencies between Bags
 
 As already said, Travel can manage several Bags at once.
 
@@ -73,17 +69,17 @@ dependencies:
   - index
 ```
 
-As you can see, `searcher` and `indexer` both declare `index` (the name of the Bag) as a dependency. This will instruct Travel to install it in both their Virtual Environments, along with its requirements (`pandas`). 
+Here, `searcher` and `indexer` both declare `index` (the name of the Bag) as a dependency. This will instruct Travel to install it in both their Virtual Environments, along with its requirements (`pandas`). 
 
 This is particularly useful to have separate Virtual Environments and thus requirements: for instance, the `searcher` didn't need the `PyYAML`, so you can split the code without worrying about duplication and still have everything in place. Splitting the packages result in better dependency management.
 
-## How to start with a new project
+# How to start with a new project
 
 If you want to start a Travel project, please have a look at Travel Plans.
 
-## How to develop with Travel
+# How to develop with Travel
 
-### Install a new requirement
+## Install a new requirement
 
 Simply add your new requirement to your `bag.yml`
 
@@ -100,7 +96,7 @@ and run the setup command from the folder of your Bag:
 travel setup
 ```
 
-### Add a new dependency
+## Add a new dependency
 
 Simply add your new dependency to your `bag.yml`
 
